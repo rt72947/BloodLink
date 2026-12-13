@@ -13,5 +13,12 @@ Rrezelinde Thaqi
         -InventariRepository.java
 
 Eliza Bajrami
+    Moduli 1(Dhuruesit dhe Koordinimi)
+        - Dhuruesi.java
+        - KoordinimiDhuruesve.java
+        - TerminiDhurimit.java
+        - Njoftimi.java
+        - IDhuruesiService.java
+        - IKoordinimiDhuruesve.java 
 
 Lorena Sadriu
