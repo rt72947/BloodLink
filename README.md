@@ -14,11 +14,14 @@ Rrezelinde Thaqi
 
 Eliza Bajrami
     Moduli 1(Dhuruesit dhe Koordinimi)
+        - Perdoruesi.java
         - Dhuruesi.java
         - KoordinimiDhuruesve.java
         - TerminiDhurimit.java
         - Njoftimi.java
         - IDhuruesiService.java
         - IKoordinimiDhuruesve.java 
+        - KoordinimiService.java
+        - DhuruesiRepository.java
 
 Lorena Sadriu
