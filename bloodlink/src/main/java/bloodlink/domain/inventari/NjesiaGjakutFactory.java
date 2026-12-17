@@ -1,5 +1,5 @@
 
-package bloodlink.business.inventari;
+package bloodlink.domain.inventari;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

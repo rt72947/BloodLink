@@ -5,10 +5,10 @@ import java.util.List;
 
 import org.springframework.web.bind.annotation.*;
 
-import bloodlink.business.inventari.DhurimiGjakut;
-import bloodlink.business.inventari.IInventariService;
-import bloodlink.business.inventari.NjesiaGjakut;
-import bloodlink.business.inventari.RezervimiGjakut;
+import bloodlink.application.inventari.IInventariService;
+import bloodlink.domain.inventari.DhurimiGjakut;
+import bloodlink.domain.inventari.NjesiaGjakut;
+import bloodlink.domain.inventari.RezervimiGjakut;
 
 @RestController
 @RequestMapping("/api/inventari")

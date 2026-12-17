@@ -1,8 +1,11 @@
-package bloodlink.business.dhuruesit;
+package bloodlink.application.dhuresit;
 
 import bloodlink.data.dhuruesit.DhuruesiRepository;
 import bloodlink.data.dhuruesit.KoordinimiRepository;
 import bloodlink.data.dhuruesit.TerminiRepository;
+import bloodlink.domain.dhuruesit.KoordinimiDhuruesve;
+import bloodlink.domain.dhuruesit.TerminiDhurimit;
+
 import org.springframework.stereotype.Service;
 
 @Service

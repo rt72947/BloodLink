@@ -1,4 +1,4 @@
-package bloodlink.business.dhuruesit;
+package bloodlink.domain.dhuruesit;
 
 import jakarta.persistence.*;
 import java.time.LocalDate;

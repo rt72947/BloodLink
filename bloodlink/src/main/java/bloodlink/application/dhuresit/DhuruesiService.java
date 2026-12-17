@@ -1,6 +1,8 @@
-package bloodlink.business.dhuruesit;
+package bloodlink.application.dhuresit;
 
 import bloodlink.data.dhuruesit.DhuruesiRepository;
+import bloodlink.domain.dhuruesit.Dhuruesi;
+
 import org.springframework.stereotype.Service;
 import java.util.List;
 

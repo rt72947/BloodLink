@@ -1,6 +1,7 @@
 package bloodlink.data.dhuruesit;
 
-import bloodlink.business.dhuruesit.Njoftimi;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import bloodlink.domain.dhuruesit.Njoftimi;
 
 public interface NjoftimiRepository extends JpaRepository<Njoftimi, Long> {}

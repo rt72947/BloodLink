@@ -1,7 +1,8 @@
 package bloodlink.data.dhuruesit;
 
-import bloodlink.business.dhuruesit.TerminiDhurimit;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import bloodlink.domain.dhuruesit.TerminiDhurimit;
 
 public interface TerminiRepository extends JpaRepository<TerminiDhurimit, Long> {
 }

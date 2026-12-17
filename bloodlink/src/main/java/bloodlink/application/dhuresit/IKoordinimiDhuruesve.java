@@ -1,4 +1,7 @@
-package bloodlink.business.dhuruesit;
+package bloodlink.application.dhuresit;
+
+import bloodlink.domain.dhuruesit.KoordinimiDhuruesve;
+import bloodlink.domain.dhuruesit.TerminiDhurimit;
 
 public interface IKoordinimiDhuruesve {
     KoordinimiDhuruesve koordinoDhuruesin(Long dhuruesiId, Long kerkesaId);

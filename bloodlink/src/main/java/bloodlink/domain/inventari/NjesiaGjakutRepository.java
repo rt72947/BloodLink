@@ -1,8 +1,7 @@
-package bloodlink.data.inventari;
+package bloodlink.domain.inventari;
 
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
-import bloodlink.business.inventari.NjesiaGjakut;
 
 public interface NjesiaGjakutRepository
         extends JpaRepository<NjesiaGjakut, Integer> {

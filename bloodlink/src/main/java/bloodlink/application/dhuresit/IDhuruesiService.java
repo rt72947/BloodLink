@@ -1,6 +1,8 @@
-package bloodlink.business.dhuruesit;
+package bloodlink.application.dhuresit;
 
 import java.util.List;
+
+import bloodlink.domain.dhuruesit.Dhuruesi;
 
 public interface IDhuruesiService {
     Dhuruesi regjistroDhuruesin(Dhuruesi dhuruesi);

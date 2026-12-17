@@ -1,6 +1,7 @@
 package bloodlink.data.dhuruesit;
 
-import bloodlink.business.dhuruesit.KoordinimiDhuruesve;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import bloodlink.domain.dhuruesit.KoordinimiDhuruesve;
 
 public interface KoordinimiRepository extends JpaRepository<KoordinimiDhuruesve, Long> {}

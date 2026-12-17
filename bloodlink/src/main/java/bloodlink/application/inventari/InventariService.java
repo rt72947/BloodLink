@@ -1,5 +1,5 @@
 
-package bloodlink.business.inventari;
+package bloodlink.application.inventari;
 
 import java.util.Collections;
 import java.util.List;
@@ -8,6 +8,10 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import bloodlink.data.inventari.InventariRepository;
+import bloodlink.domain.inventari.DhurimiGjakut;
+import bloodlink.domain.inventari.NjesiaGjakut;
+import bloodlink.domain.inventari.NjesiaGjakutFactory;
+import bloodlink.domain.inventari.RezervimiGjakut;
 
 @Service
 public class InventariService implements IInventariService {

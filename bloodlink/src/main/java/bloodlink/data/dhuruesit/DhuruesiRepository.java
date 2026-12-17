@@ -1,7 +1,9 @@
 package bloodlink.data.dhuruesit;
 
-import bloodlink.business.dhuruesit.Dhuruesi;
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import bloodlink.domain.dhuruesit.Dhuruesi;
+
 import java.util.List;
 import java.util.Optional;
 

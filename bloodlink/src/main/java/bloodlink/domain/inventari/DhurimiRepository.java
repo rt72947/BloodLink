@@ -1,7 +1,6 @@
-package bloodlink.data.inventari;
+package bloodlink.domain.inventari;
 
 import org.springframework.data.jpa.repository.JpaRepository;
-import bloodlink.business.inventari.DhurimiGjakut;
 
 public interface DhurimiRepository
         extends JpaRepository<DhurimiGjakut, Integer> {
