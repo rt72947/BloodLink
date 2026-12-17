@@ -1,4 +1,4 @@
-package bloodlink.application.dhuresit;
+package bloodlink.application.dhuruesit;
 
 import java.util.List;
 

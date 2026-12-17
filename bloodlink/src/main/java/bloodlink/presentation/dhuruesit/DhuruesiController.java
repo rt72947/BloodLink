@@ -1,6 +1,6 @@
 package bloodlink.presentation.dhuruesit;
 
-import bloodlink.application.dhuresit.IDhuruesiService;
+import bloodlink.application.dhuruesit.IDhuruesiService;
 import bloodlink.domain.dhuruesit.Dhuruesi;
 
 import org.springframework.web.bind.annotation.*;

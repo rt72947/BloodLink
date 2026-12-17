@@ -1,4 +1,4 @@
-package bloodlink.application.dhuresit;
+package bloodlink.application.dhuruesit;
 
 import bloodlink.data.dhuruesit.DhuruesiRepository;
 import bloodlink.data.dhuruesit.NjoftimiRepository;

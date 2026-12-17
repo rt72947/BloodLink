@@ -1,4 +1,4 @@
-package bloodlink.application.dhuresit;
+package bloodlink.application.dhuruesit;
 
 import bloodlink.data.dhuruesit.DhuruesiRepository;
 import bloodlink.data.dhuruesit.KoordinimiRepository;
@@ -9,7 +9,7 @@ import bloodlink.domain.dhuruesit.TerminiDhurimit;
 import org.springframework.stereotype.Service;
 
 @Service
-public class KoordinimiService implements IKoordinimiDhuruesve {
+public class KoordinimiService implements IKoordinimiService {
     private final DhuruesiRepository dhuruesit;
     private final KoordinimiRepository koordinimet;
     private final TerminiRepository terminet;
