@@ -1,9 +1,9 @@
-package bloodlink.application.dhuresit;
+package bloodlink.application.dhuruesit;
 
 import bloodlink.domain.dhuruesit.KoordinimiDhuruesve;
 import bloodlink.domain.dhuruesit.TerminiDhurimit;
 
-public interface IKoordinimiDhuruesve {
+public interface IKoordinimiService {
     KoordinimiDhuruesve koordinoDhuruesin(Long dhuruesiId, Long kerkesaId);
     KoordinimiDhuruesve perditesoPergjigjen(Long koordinimiId, boolean konfirmuar);
     TerminiDhurimit caktoTerminin(TerminiDhurimit termini);
