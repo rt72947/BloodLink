@@ -7,11 +7,9 @@ import java.util.List;
 import org.springframework.stereotype.Repository;
 
 import bloodlink.domain.inventari.DhurimiGjakut;
-import bloodlink.domain.inventari.DhurimiRepository;
 import bloodlink.domain.inventari.NjesiaGjakut;
-import bloodlink.domain.inventari.NjesiaGjakutRepository;
 import bloodlink.domain.inventari.RezervimiGjakut;
-import bloodlink.domain.inventari.RezervimiRepository;
+
 
 @Repository
 public class InventariRepository {
