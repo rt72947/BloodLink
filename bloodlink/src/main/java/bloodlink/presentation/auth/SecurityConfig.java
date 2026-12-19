@@ -62,6 +62,8 @@ public class SecurityConfig {
                                 "/api/auth/register",
                                 "/api/auth/login"
                         ).permitAll()
+                        .requestMatchers("/api/dhuruesit/**", "/api/inventari/**")
+                        .hasAnyRole("STAF_MJEKESOR", "ADMIN")
                         .anyRequest().authenticated())
                 .addFilterBefore(
                         jwtAuthenticationFilter,
